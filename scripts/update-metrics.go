@@ -84,6 +84,9 @@ func main() {
 		var langs map[string]int64
 		get(client, repo.Languages, &langs)
 		for lang, bytes := range langs {
+			if excludedLanguage(lang) {
+				continue
+			}
 			languageBytes[lang] += bytes
 			m.TotalBytes += bytes
 		}
@@ -198,6 +201,11 @@ func render(m metrics) string {
 </svg>
 `)
 	return out.String()
+}
+
+func excludedLanguage(name string) bool {
+	name = strings.ToLower(name)
+	return name == "lua" || strings.Contains(name, "tree-sitter")
 }
 
 func trim(value string, max int) string {

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" role="img" aria-labelledby="title desc">
+  <title id="title">viimaru's profile</title>
+  <desc id="desc">Vitor uses NixOS and Neovim, writes Go, Rust, PHP, and C, and spends time in terminals and servers.</desc>
+  <rect x="8" y="8" width="744" height="174" rx="10" fill="#282828" stroke="#504945" stroke-width="3"/>
+
+  <g transform="translate(38 57) scale(3.1)" fill="#83a598">
+    <path d="M7.352 1.592l-1.364.002L5.32 2.75l1.557 2.713-3.137-.008-1.32 2.34H14.11l-1.353-2.332-3.192-.006-2.214-3.865zm6.175 0l-2.687.025 5.846 10.127 1.341-2.34-1.59-2.765 2.24-3.85-.683-1.182h-1.336l-1.57 2.705-1.56-2.72zm6.887 4.195l-5.846 10.125 2.696-.008 1.601-2.76 4.453.016.682-1.183-.666-1.157-3.13-.008L21.778 8.1l-1.365-2.313zM9.432 8.086l-2.696.008-1.601 2.76-4.453-.016L0 12.02l.666 1.157 3.13.008-1.575 2.71 1.365 2.315L9.432 8.086zM7.33 12.25l-.006.01-.002-.004-1.342 2.34 1.59 2.765-2.24 3.85.684 1.182H7.35l.004-.006h.001l1.567-2.698 1.558 2.72 2.688-.026-.004-.006h.01L7.33 12.25zm2.55 3.93l1.354 2.332 3.192.006 2.215 3.865 1.363-.002.668-1.156-1.557-2.713 3.137.008 1.32-2.34H9.881Z"/>
+  </g>
+
+  <text x="128" y="82" fill="#ebdbb2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="25" font-weight="bold">viimaru</text>
+  <text x="130" y="107" fill="#a89984" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">Vitor</text>
+  <text x="130" y="142" fill="#83a598" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">NixOS / Linux</text>
+
+  <path d="M288 32v126" stroke="#504945" stroke-width="2"/>
+
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+    <text x="318" y="61" fill="#83a598" font-size="11">EDITOR</text>
+    <text x="405" y="61" fill="#ebdbb2" font-size="14">Neovim</text>
+
+    <text x="318" y="104" fill="#83a598" font-size="11">CODE</text>
+    <g fill="#3c3836" stroke="#665c54">
+      <rect x="405" y="85" width="43" height="27" rx="5"/>
+      <rect x="456" y="85" width="51" height="27" rx="5"/>
+      <rect x="515" y="85" width="48" height="27" rx="5"/>
+      <rect x="571" y="85" width="35" height="27" rx="5"/>
+    </g>
+    <g fill="#ebdbb2" font-size="12" text-anchor="middle">
+      <text x="426.5" y="103">Go</text>
+      <text x="481.5" y="103">Rust</text>
+      <text x="539" y="103">PHP</text>
+      <text x="588.5" y="103">C</text>
+    </g>
+
+    <text x="318" y="145" fill="#83a598" font-size="11">HABITAT</text>
+    <text x="405" y="145" fill="#ebdbb2" font-size="14">terminal / servers</text>
+  </g>
+</svg>
